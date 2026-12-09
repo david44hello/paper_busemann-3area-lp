@@ -1,7 +1,9 @@
 # Busemann's (1949) Convex Extension Conjecture Holds for Three-Dimensional Area in $L_p$, $1.4275 \le p \le 3.6$
 
 **Author:** Dave Goel  
-**First version:** December 9, 2026 (v1.01)
+**First version:** December 9, 2026 (v1.01)  
+**Zenodo Concept DOI:** https://doi.org/10.5281/zenodo.25012861  
+**Zenodo v1.01 DOI:** https://doi.org/10.5281/zenodo.25012862
 
 ## Abstract
 
