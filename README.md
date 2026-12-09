@@ -3,7 +3,8 @@
 **Author:** Dave Goel  
 **First version:** December 9, 2026 (v1.01)  
 **Zenodo Concept DOI:** https://doi.org/10.5281/zenodo.25012861  
-**Zenodo v1.01 DOI:** https://doi.org/10.5281/zenodo.25012862
+**Zenodo v1.01 DOI:** https://doi.org/10.5281/zenodo.25012862  
+**Hexagon:** https://hexagonmath.org/2612.00934
 
 ## Abstract
 
