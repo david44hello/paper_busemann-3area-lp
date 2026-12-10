@@ -148,8 +148,18 @@ review:
   reviewers:
   - Google Gemini
   notes: >-
-    Pending independent statement audit and cold verification receipts (cold build, PrintAxioms,
-    kernel replay, and sandboxed lake comparator).
+    Independent statement audit and cold verification passed on Freeze #1 commit 3b95c788 (tree
+    28a8ea6e; zero code authored by verifier; all 32 tracked .lean files, comparator.json,
+    CLAIM_MAP.tsv, AUDIT.md, scripts, and manifests carry over byte-identically into Row-1):
+    cold scripts/check.sh PASS (3,595 jobs, 0 errors across all 30 zero-sorry proof modules;
+    20 mapped declarations across 9 rows, 10 unmapped, AUDIT.md exact match), PrintAxioms.lean
+    10/10 and full public-theorem probe 63/63 strictly on [propext, Classical.choice, Quot.sound],
+    7/7 independent kernel replay PASS on 48,828-record export (SHA-256 11a1b2990bc82835...,
+    including leanchecker olean replay across 28 modules + 1 empty parent, leanchecker,
+    leanchecker-paranoid, lean4lean 48,825, bundled nanoda 50,822, con-leche --verified 48,828,
+    con-ron --verified 48,828, and standalone nanoda 0.4.32 50,822), and 4/4 sandboxed bwrap
+    lake comparator PASS across all 10 targets (standard, external nanoda 0.4.32, --paranoid
+    44,520 decls across all 6 kernels, and negative control rejecting mutated pyritohedronForm).
 alignment:
   namespace: Busemann
   statements:

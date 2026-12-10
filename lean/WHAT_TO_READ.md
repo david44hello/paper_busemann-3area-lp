@@ -108,6 +108,22 @@ Recorded honestly in `CLAIM_MAP.tsv`:
 
 ## 4. Verification
 
-Pending independent statement audit and cold verification receipts (`scripts/check.sh`,
-`PrintAxioms.lean`, `scripts/kernel_replay.sh` + standalone `nanoda 0.4.32`, and sandboxed
-`bwrap` `lake comparator`).
+Independently verified from a cold checkout on Freeze #1 commit `3b95c7883b78aaa5910ed4c809ba946994003363`
+(`tree 28a8ea6eee04d304a912ac90f64d423f14ceb2e9`; all `32` tracked `.lean` files, `comparator.json`,
+`CLAIM_MAP.tsv`, `AUDIT.md`, scripts, and manifests carry over byte-identically into this doc-only
+Row-1 commit):
+
+- **Cold `bash scripts/check.sh`:** `Build completed successfully (3595 jobs)`, `0` errors across all
+  `30` zero-sorry proof modules (`28` `Busemann/*` + `Busemann.lean` + `RegistrySolution.lean`),
+  `Audited 20 distinct declarations across 9 mapped rows (10 unmapped)`, `AUDIT.md` exact match.
+- **Axiom Reports:** `PrintAxioms.lean` (`10/10`) and full public-theorem probe (`63/63`) strictly
+  `[propext, Classical.choice, Quot.sound]`, `0` custom axioms.
+- **Whole-Library Kernel Replay (`7/7` independent kernels):** `leanchecker` olean replay (`28`
+  modules + `1` declaration-free root parent = `29` inventoried); `leanexport` (`408/408` safe names,
+  `48,828` records, `361,922,705` bytes, SHA-256 `11a1b2990bc82835d71363a2827a52bd1cf2d639a3dd5f75b88f2f41609d9404`)
+  accepted by `leanchecker --from-export`, `leanchecker-paranoid --from-export`, `lean4lean --import`
+  (`48,825` decls), bundled `nanoda` (`50,822` decls), `con-leche --verified` (`48,828` decls),
+  `con-ron --verified` (`48,828` decls), and standalone `nanoda 0.4.32` (`50,822` decls, `0` errors).
+- **Sandboxed `bwrap` `lake comparator` (`4/4` PASS, all `10` targets):** standard (`3,550` jobs),
+  external `nanoda 0.4.32`, `--paranoid` (all `6/6` kernels on `44,520` decls), and negative control
+  (mutated `pyritohedronForm` `37 -> 38`) cleanly rejected (`exit 1`).
