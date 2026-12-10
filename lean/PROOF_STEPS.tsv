@@ -1,0 +1,14 @@
+paper_id	lean_declaration	proof_module	summary
+Theorem 5.7(1)	Busemann.Spherical.round_integral_three_cones	Busemann/SphereEnergy.lean	derives tangent-gradient energy of printed polynomial tilt on S^2, proves vanishing gauge moments, recovers sphereForm, and certifies -1/12 < [15.6211, 15.6213] < 65/4
+Theorem 5.7(1)	Busemann.sphere_choi_certificate	Busemann/ThreeCone.lean	proves the exact rational 19/13 Choi sum-of-squares identity certifying rank-one floor >= 65/4 on sphereForm
+Theorem 5.7(1)-(2)	Busemann.rational_three_cone_separation	Busemann/ThreeCone.lean	proves simultaneous three-cone separation for sphereForm and limiting tetrakisForm (-63/32, calibrated floor in [50.1337, 50.1339], exact rank-one floor 4825/96)
+Theorem 5.6(3)	Busemann.pyritohedron_exact_gap	Busemann/Pyritohedron.lean	proves exact calibrated floor (110 - 2 sqrt 1261)/3 < exact rank-one floor 528/37 for the printed pyritohedron chiral form
+Theorem 5.1(1) & Appendix B.2	Busemann.Spherical.choi_parity_block_floor	Busemann/ChoiBlock.lean	evaluates the two 3x3 symmetric Choi parity-block Gram matrices (denominators 3465 and 221*3465) from S^2 integrals and proves the strict factor 13 floor
+Theorem 2.4(1)	Busemann.strict_frame_calibration	Busemann/Frames.lean	proves strict determinant calibration |det(P o L)| < frameDensity for every injective competing frame leaving a 1-complemented finite-dimensional slice of a strictly convex Banach space
+Theorem 2.4(1)	Busemann.hilbert_global_support	Busemann/Hilbert.lean	specializes strict_frame_calibration via orthogonal projection to arbitrary finite-dimensional subspaces of real inner product spaces
+Theorem 2.4	Busemann.coordinate_Lp_graph_support	Busemann/CoordinatePlanes.lean	proves strict volume drop for every nonzero linear graph over a coordinate plane in the power-sum L_p ball for every p > 0
+Theorem 4.6	Busemann.product_face_tilt_rigidity	Busemann/ProductFace.lean	proves that convexity and flatness on an open face force constant transverse Frechet derivative
+Theorem 4.8	Busemann.cross_polytope_ridge_floor	Busemann/Ridge.lean	diagonalizes the finite-difference cross-polytope ridge quadratic form in Walsh coordinates and proves the global lower bound >= mean squared contracted tilt
+Theorem 3.1	Busemann.singular_schur_energy	Busemann/Gauge.lean	proves the singular Schur-complement semidefinite energy criterion and exact second derivative of |det(I + t M^T B)|
+Theorem 3.3(1)	Busemann.Laguerre.tensor_laguerre_modes	Busemann/TensorModes.lean	proves algebraic Laguerre polynomial bases, weighted half-line ODE eigenvalues, positive finite L^2 norms, and multi-index orthogonality in every finite dimension k
+Appendix A.2	Busemann.subquadratic_tilt_tail	Busemann/TiltTail.lean	proves exact anisotropy minimization and the subquadratic tail inequality (1 + 0.17 R)^2 < tiltObjective(b,R,z)^3 for b >= 0.2558 and R >= 9/16

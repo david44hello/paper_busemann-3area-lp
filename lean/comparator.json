@@ -1,0 +1,22 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "Busemann.Spherical.round_integral_three_cones",
+    "Busemann.sphere_choi_certificate",
+    "Busemann.rational_three_cone_separation",
+    "Busemann.pyritohedron_exact_gap",
+    "Busemann.Spherical.choi_parity_block_floor",
+    "Busemann.strict_frame_calibration",
+    "Busemann.hilbert_global_support",
+    "Busemann.coordinate_Lp_graph_support",
+    "Busemann.product_face_tilt_rigidity",
+    "Busemann.cross_polytope_ridge_floor"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
