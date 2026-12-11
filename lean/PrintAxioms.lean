@@ -5,7 +5,7 @@ module
 
 public import RegistrySolution
 
-/-! # Kernel dependency report for the ten compared Palomar declarations -/
+/-! # Kernel dependency report for ten library results including the single comparison target -/
 
 #check @Busemann.Spherical.round_integral_three_cones
 #print axioms Busemann.Spherical.round_integral_three_cones

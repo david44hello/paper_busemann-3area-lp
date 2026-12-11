@@ -1,34 +1,12 @@
 version: v0.4
 project:
-  name: >-
-    Three-Cone Choi Separation, Banach Determinant Calibration, and Spectral Cores for Busemann's
-    (1949) Convex Extension Problem
+  name: An exact gap between minor correction and rank-one bounds for the pyritohedron quadratic form
   description: >-
-    A 100% unconditional Lean 4.35.0 formalization of the exact algebraic, geometric, spectral,
-    and analytic core results of "Busemann's (1949) Convex Extension Conjecture Holds for
-    Three-Dimensional Area in Lp, 1.4275 <= p <= 3.6" (Dave Goel, v1.01, 37 pp.): Theorem 5.7(1)
-    round-sphere B_2^3 integral Hessian recovery from the printed polynomial tilt, vanishing gauge
-    moments, exact 19/13 Choi sum-of-squares certificate, and simultaneous three-cone separation
-    (-1/12 < [15.6211, 15.6213] < 65/4); Theorem 5.7(2) limiting tetrakis hexahedron three-cone
-    separation (-63/32 < [50.1337, 50.1339] < 4825/96); Theorem 5.6(3) exact pyritohedron
-    Terpstra-Choi gap ((110 - 2*sqrt(1261))/3 < 528/37); Theorem 5.1(1) / Appendix B.2 exact 3x3
-    symmetric Choi parity-block Gram matrices (denominators 3465 and 221*3465) and strict factor
-    13 floor; Theorem 2.4(1) strict Banach determinant calibration for 1-complemented slices in
-    strictly convex real Banach spaces, Hilbert orthogonal-projection specialization, and strict
-    coordinate L_p graph volume support for all p > 0; Theorem 4.6 open-face tilt rigidity; and
-    Theorem 4.8 Walsh-diagonalized cross-polytope ridge floor across all dimensions k. All 28
-    modules under lean/Busemann/, root lean/Busemann.lean, and lean/RegistrySolution.lean (30
-    zero-sorry proof modules total) compile with zero sorry, zero custom Lean axioms, zero external
-    hypotheses, zero native_decide, and zero Arb imports on Lean's three standard axioms (propext,
-    Classical.choice, Quot.sound). Companion library modules also prove unconditionally the
-    singular Schur energy and arbitrary-dimension shear second-variation identities (Theorem 3.1
-    core), monic generalized Laguerre polynomial bases, weighted ODE eigenvalues, and multi-index
-    L^2 orthogonality (Theorem 3.3(1) polynomial core), and the Appendix A.2 anisotropy tilt
-    minimization and subquadratic tail inequality (b >= 0.2558, R >= 9/16). Theorem 2.1 (global
-    3-area convex extension in L_p across 1.4275 <= p <= 3.6000 and its 128-bit FLINT/Arb
-    verification supplement), Theorems 2.2-2.3, 2.5-2.6, smooth/polytopal ambient norm realizations
-    on R^6, Theorems 3.2, 3.3(2), 3.6, 3.8, 4.1-4.5, 4.7, 4.9-4.15, the full Sobolev Choi floor in
-    Theorem 5.1, Theorems 5.2-5.5, and Theorem 5.6(1)-(2) are NOT formalized in Lean.
+    The comparison covers the two sharp bounds for one given form.
+    Consider the real 3 × 3 matrix form Q with coefficients (d, c, a, b) = (20, −6, 16, 37) in Theorem 5.6(3). The largest μ for which one fixed linear combination of the nine signed minors of order two can be added to Q so that the result is at least μ times the squared Frobenius norm for every matrix is (110 − 2√1261)/3. On all real outer products the largest such coefficient for Q itself is 528/37, strictly larger.
+    This does not establish a geometric realization, a general symmetry
+    classification or global convex extension. Nine other results remain
+    in the library outside the comparison.
   authors:
   - Dave Goel
   license: Apache-2.0
@@ -37,18 +15,18 @@ project:
 classification:
   arxiv:
   - math.MG
+  - math.DG
   - math.FA
-  - math.OC
-  - math.AP
   msc2020:
   - 52A21
   - 52A38
-  - 49J45
+  - 49Q20
   - 46B20
+  - 52A40
+  - 53C60
 sources:
 - title: >-
-    Busemann's (1949) Convex Extension Conjecture Holds for Three-Dimensional Area in Lp, 1.4275
-    <= p <= 3.6
+    Busemann's (1949) Convex Extension Conjecture Holds for Three-Dimensional Area in Lp, 1.4275 ≤ p ≤ 3.6
   authors:
   - Dave Goel
   id: 10.5281/zenodo.25012861
@@ -95,22 +73,10 @@ sources:
 status:
   completeness: partial
   scope: >-
-    Compares ten unconditional flagship theorems in lean/RegistryChallenge.lean (231 lines, 10
-    deliberate statement-side sorry placeholders) and lean/RegistrySolution.lean:
-    Busemann.Spherical.round_integral_three_cones, Busemann.sphere_choi_certificate,
-    Busemann.rational_three_cone_separation, Busemann.pyritohedron_exact_gap,
-    Busemann.Spherical.choi_parity_block_floor, Busemann.strict_frame_calibration,
-    Busemann.hilbert_global_support, Busemann.coordinate_Lp_graph_support,
-    Busemann.product_face_tilt_rigidity, and Busemann.cross_polytope_ridge_floor, supported by 28
-    companion modules under lean/Busemann/ plus root lean/Busemann.lean (30 zero-sorry proof
-    modules total with RegistrySolution.lean; zero sorry, zero custom Lean axioms, zero external
-    hypotheses, zero native_decide, zero Arb imports). Companion modules also prove unconditionally
-    the Theorem 3.1 singular Schur / shear second-variation identities, Theorem 3.3(1) Laguerre
-    polynomial eigenmode orthogonality, and Appendix A.2 analytic tilt minimization and tail
-    bounds. Does NOT formalize Theorem 2.1 (global 3-area L_p conjecture on [1.4275, 3.6000] and
-    its 128-bit FLINT/Arb supplement), Theorems 2.2-2.3, 2.5-2.6, ambient norm realizations on R^6,
-    Theorems 3.2, 3.3(2), 3.6, 3.8, 4.1-4.5, 4.7, 4.9-4.15, the full Sobolev Choi floor in Theorem
-    5.1, Theorems 5.2-5.5, or Theorem 5.6(1)-(2).
+    Only Busemann.pyritohedron_exact_gap is compared. For the concrete form
+    specified in the proof guide, the two optimal coefficients are attained
+    and strictly separated. RegistryChallenge.lean contains one deliberate
+    statement placeholder. The 30 proof modules are complete.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -121,137 +87,35 @@ automation:
   methods:
   - method: agent
     tool_setup: >-
-      Under the author's direction, an OpenAI Codex prover session authored the Lean 4.35.0 proof
-      library (lean/Busemann/) and standalone verified comparator statements; a Google Gemini
-      coordinating session integrated the unified pure Apache-2.0 release wrapper, claim maps,
-      audit scripts, and metadata; and an independent Google Gemini verifier session (separate run,
-      zero code authored) audited statements against the frozen v1.01 manuscript and independently
-      verified the cold build, kernel axiom reports, kernel replay, and comparator checks.
+      Under the author's direction, OpenAI Codex wrote the Lean proofs and
+      prepared the single comparison. Google Gemini packaged the library.
+      A separate Google Gemini session audited the statements against the
+      manuscript and checked the build, axiom reports and proof replay.
+      Review and production used distinct sessions.
 fidelity:
   divergences: >-
-    (1) Partial paper scope: Theorem 2.1 (global 3-area convex extension in L_p for 1.4275 <= p <=
-    3.6000 and its 18-file 128-bit FLINT/Arb outward-rounded verification supplement) is NOT
-    formalized or replayed in Lean. Also NOT formalized: Theorems 2.2-2.3, 2.5-2.6, smooth/polytopal
-    ambient norm realizations on R^6 (Theorems 3.1(1) and 5.7), Theorem 3.2, full self-adjoint L^2
-    Laguerre spectral completeness (Theorem 3.3(2)), all-dimension pure-C^2 ellipsoid neighborhoods
-    and two-sided B_p^k polyconvexity (Lemmas 3.4-3.5, 3.7, Theorems 3.6, 3.8), Theorems 4.1-4.5,
-    4.7, 4.9-4.15, the full Sobolev Choi floor in Theorem 5.1, Theorems 5.2-5.5, and Theorem
-    5.6(1)-(2).
-    (2) Polytope gap statements (pyritohedron_exact_gap and the tetrakis part of
-    rational_three_cone_separation) start from the manuscript's printed rational quadratic forms
-    rather than deriving the second variation from polytopal facet geometry; round_integral_three_cones
-    evaluates the printed polynomial tilt integrals on S^2 directly before ambient norm realization.
-    (3) coordinate_Lp_graph_support holds for all real exponents p > 0 (covering finite p >= 1 as a
-    special case).
+    The coefficients are inputs to the algebraic calculation. No derivation
+    from a volume Hessian or classification of invariant forms is used.
+    The homogeneous rank-one inequality is equivalent to testing unit vectors.
+    All nine signed minors are allowed with coefficients fixed across matrices.
+    Global convex extension and the computer-assisted interval calculations
+    are outside this comparison.
 review:
   status: agent-reviewed
   reviewers:
   - Google Gemini
   notes: >-
-    Independent statement audit and cold verification passed on Freeze #1 commit 3b95c788 (tree
-    28a8ea6e; zero code authored by verifier; all 32 tracked .lean files, comparator.json,
-    CLAIM_MAP.tsv, AUDIT.md, scripts, and manifests carry over byte-identically into Row-1):
-    cold scripts/check.sh PASS (3,595 jobs, 0 errors across all 30 zero-sorry proof modules;
-    20 mapped declarations across 9 rows, 10 unmapped, AUDIT.md exact match), PrintAxioms.lean
-    10/10 and full public-theorem probe 63/63 strictly on [propext, Classical.choice, Quot.sound],
-    7/7 independent kernel replay PASS on 48,828-record export (SHA-256 11a1b2990bc82835...,
-    including leanchecker olean replay across 28 modules + 1 empty parent, leanchecker,
-    leanchecker-paranoid, lean4lean 48,825, bundled nanoda 50,822, con-leche --verified 48,828,
-    con-ron --verified 48,828, and standalone nanoda 0.4.32 50,822), and 4/4 sandboxed bwrap
-    lake comparator PASS across all 10 targets (standard, external nanoda 0.4.32, --paranoid
-    44,520 decls across all 6 kernels, and negative control rejecting mutated pyritohedronForm).
+    A separate audit checked the form and both constants against version 1.01.
+    All seven checker runs passed on the unchanged library export, using
+    Lean 4.35.0 in default and paranoid modes, lean4lean --import, con-leche
+    and con-ron in verified mode, and bundled NanoDa and standalone NanoDa
+    0.4.32, two runs of one implementation. See WHAT_TO_READ.md.
 alignment:
   namespace: Busemann
   statements:
   - source: >-
-      Theorem 5.7(1) (round-sphere B_2^3 integral Hessian and three-cone separation): for the
-      printed polynomial tilt on S^2, all nine gauge moments vanish, the integrated tangent-gradient
-      energy equals sphereForm, the normalized axis value is -1/12, the optimal calibrated floor
-      lies in [15.6211, 15.6213], and 65/4 is a rank-one floor.
-    lean: Busemann.Spherical.round_integral_three_cones
-    module: RegistryChallenge
-    status: proved
-    note: >-
-      Unconditional pure-Mathlib theorem; proved in Busemann.SphereEnergy directly from cylindrical
-      (t, theta) iterated integrals on S^2.
-  - source: >-
-      Theorem 5.7(1) proof (exact 19/13 Choi sum-of-squares certificate): decomposes sphereForm(u v^T)
-      - (65/4) ||u v^T||_F^2 explicitly as a nonnegative combination of choiPlus, skewSquares(19/13),
-      forwardSq, and reverseSq.
-    lean: Busemann.sphere_choi_certificate
-    module: RegistryChallenge
-    status: proved
-    note: >-
-      Unconditional pure-Mathlib algebraic identity; proved in Busemann.ThreeCone.
-  - source: >-
-      Theorem 5.7(1)-(2) (simultaneous three-cone separation for sphere and limiting tetrakis forms):
-      certifies -1/12 < [15.6211, 15.6213] < 65/4 for sphereForm and -63/32 < [50.1337, 50.1339] <
-      4825/96 (exact greatest rank-one floor) for tetrakisForm.
-    lean: Busemann.rational_three_cone_separation
-    module: RegistryChallenge
-    status: proved
-    note: >-
-      Unconditional pure-Mathlib theorem; proved in Busemann.ThreeCone (starts at the rational
-      tetrakis matrix form without the O(delta) polytope perturbation).
-  - source: >-
-      Theorem 5.6(3) (exact sharp-corner pyritohedron Terpstra-Choi gap): for pyritohedronForm, the
-      exact greatest calibrated floor is (110 - 2*sqrt(1261))/3, the exact greatest rank-one floor
-      is 528/37, and (110 - 2*sqrt(1261))/3 < 528/37.
+      Theorem 5.6(3), algebraic bounds only.
+      Consider the real 3 × 3 matrix form Q with coefficients (d, c, a, b) = (20, −6, 16, 37) in Theorem 5.6(3). The largest μ for which one fixed linear combination of the nine signed minors of order two can be added to Q so that the result is at least μ times the squared Frobenius norm for every matrix is (110 − 2√1261)/3. On all real outer products the largest such coefficient for Q itself is 528/37, strictly larger.
     lean: Busemann.pyritohedron_exact_gap
     module: RegistryChallenge
     status: proved
-    note: >-
-      Unconditional pure-Mathlib theorem; proved in Busemann.Pyritohedron.
-  - source: >-
-      Theorem 5.1(1) & Appendix B.2 (3x3 symmetric Choi parity-block Sylvester bound): evaluates the
-      two 3x3 Gram matrices from S^2 surface integrals (denominators 3465 and 221*3465) and proves
-      v^T D v < 13 (E v)^T C^{-1} (E v) for every nonzero v in R^3.
-    lean: Busemann.Spherical.choi_parity_block_floor
-    module: RegistryChallenge
-    status: proved
-    note: >-
-      Unconditional pure-Mathlib theorem; proved in Busemann.ChoiBlock and Busemann.BlockFloor.
-  - source: >-
-      Theorem 2.4(1) (strict Banach determinant calibration at 1-complemented slices): in any strictly
-      convex real Banach space X with contractive projection P onto an isometric finite-dimensional
-      slice E, every injective competing frame L leaving E satisfies |det(P o L)| < frameDensity(L).
-    lean: Busemann.strict_frame_calibration
-    module: RegistryChallenge
-    status: proved
-    note: >-
-      Unconditional pure-Mathlib theorem; proved in Busemann.Frames (includes singular projected
-      frames).
-  - source: >-
-      Theorem 2.4(1) Hilbert specialization: for every finite-dimensional subspace K of a real inner
-      product space X and injective frame L leaving K, |det(P_K o L)| < frameDensity(L).
-    lean: Busemann.hilbert_global_support
-    module: RegistryChallenge
-    status: proved
-    note: >-
-      Unconditional pure-Mathlib theorem; proved in Busemann.Hilbert.
-  - source: >-
-      Theorem 2.4 coordinate L_p slices: for every real p > 0 and nonzero linear map T : R^k -> R^m,
-      the graph unit ball {x : |x|_p^p + |Tx|_p^p <= 1} has positive volume strictly less than the
-      base L_p unit ball.
-    lean: Busemann.coordinate_Lp_graph_support
-    module: RegistryChallenge
-    status: proved
-    note: >-
-      Unconditional pure-Mathlib theorem; proved in Busemann.CoordinatePlanes.
-  - source: >-
-      Theorem 4.6 face-rigidity core: convexity of H : E x Y -> R and flatness of H(-, 0) on S force
-      transverse Frechet derivatives at any a in S and b in interior(S) to coincide.
-    lean: Busemann.product_face_tilt_rigidity
-    module: RegistryChallenge
-    status: proved
-    note: >-
-      Unconditional pure-Mathlib theorem; proved in Busemann.ProductFace.
-  - source: >-
-      Theorem 4.8 cross-polytope Walsh ridge floor: for gauge-fixed orthant Walsh modes across all
-      dimensions k, the finite-difference ridge quadratic form is bounded below by the mean squared
-      contracted tilt.
-    lean: Busemann.cross_polytope_ridge_floor
-    module: RegistryChallenge
-    status: proved
-    note: >-
-      Unconditional pure-Mathlib theorem; proved in Busemann.Ridge and Busemann.Walsh.
