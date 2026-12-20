@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this manuscript, please use the metadata below."
+title: "Busemann's (1949) Convex Extension Conjecture Holds for Three-Dimensional Area in Lp, 1.4275 \u2264 p \u2264 3.6"
+type: article
+authors:
+  - family-names: "Goel"
+    given-names: "Dave"
+    orcid: "https://orcid.org/0009-0008-7568-1943"
+version: "v2"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25012861"
+repository-code: "https://github.com/david44hello/paper_busemann-3area-lp"

@@ -1,31 +1,25 @@
-# Busemann's (1949) Convex Extension Conjecture Holds for Three-Dimensional Area in $L_p$, $1.4275 \le p \le 3.6$
+# Busemann's (1949) Convex Extension Conjecture Holds for Three-Dimensional Area in Lp, 1.4275 ≤ p ≤ 3.6
 
-**Author:** Dave Goel  
-**First version:** December 9, 2026 (v1.01)  
-**Zenodo Concept DOI:** https://doi.org/10.5281/zenodo.25012861  
-**Zenodo v1.01 DOI:** https://doi.org/10.5281/zenodo.25012862  
-**Hexagon:** https://hexagonmath.org/2612.00934
+**Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v2` (December 20, 2026 UTC; mathematics unchanged, Palomar registry and Lean 4 formalization links added)  
+**Preprint (Hexagon Math):** [hexagonmath.org/2612.00934](https://hexagonmath.org/2612.00934)  
+**Preprint (Zenodo Concept DOI — latest version):** [10.5281/zenodo.25012861](https://doi.org/10.5281/zenodo.25012861) (v1: [10.5281/zenodo.25012862](https://doi.org/10.5281/zenodo.25012862))  
+**Palomar Registry:** [`PALOMAR-2026-12-14-000018`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000018&version=1)  
+**Lean 4 Formalization:** [`v2.02`](https://github.com/david44hello/paper_busemann-3area-lp/tree/v2.02)
+
+[v2 Preprint PDF](paper/Goel_Busemann_3Area_Lp_v2.pdf) · [v2 LaTeX source](paper/Goel_Busemann_3Area_Lp_v2.tex)
 
 ## Abstract
 
-Busemann's convex extension conjecture (1949; Busemann–Petty Problem 10, 1956) asks whether the $k$-dimensional Busemann–Hausdorff area density of every $d$-dimensional normed space extends from simple $k$-vectors to a norm on the $k$-th exterior power. Lines, two-planes, and hyperplanes are settled, whereas intermediate dimensions $3 \le k \le d-2$ remain open in general. We prove global convex extension for three-dimensional area in every $L_p$ space ($d \ge 4$, including infinite-dimensional $L_p$) with $1.4275 \le p \le 3.6000$, alongside large-tilt bounds on $[1.25,1.435]$ and $[4,6]$ and general Banach-space support theorems. At second variation in every $(k,d)$, we prove polyconvexity on $C^2$ ellipsoid neighborhoods, two-sided $\ell_p^k$ intervals around $p=2$, and polar dual classes of inherited products, cross-polytopes, iterated bipyramids, and factor-additive $\ell_1$-joins, with global Grassmannian support upgrades at $E_0$ (and smooth collars) for coercive/gauge-fixed transversely stiffened norms. Finally, we prove constructive spectral floors against Choi's biquadratic witnesses and construct genuine Busemann Hessians separating positive semidefiniteness, polyconvexity, and rank-one convexity.
+Busemann's convex extension conjecture (1949; Busemann–Petty Problem 10, 1956) asks whether the k-dimensional Busemann–Hausdorff area density of every d-dimensional normed space extends from simple k-vectors to a norm on the k-th exterior power. Lines, two-planes, and hyperplanes are settled, whereas intermediate dimensions 3 ≤ k ≤ d−2 remain open in general. We prove global convex extension for three-dimensional area in every L_p space (d ≥ 4, including infinite-dimensional L_p) with 1.4275 ≤ p ≤ 3.6000, alongside large-tilt bounds on [1.25, 1.435] and [4, 6] and general Banach-space support theorems, second-variation polyconvexity upgrades, and constructive spectral floors separating positive semidefiniteness, polyconvexity, and rank-one convexity. Parts of the results are verified in Lean.
 
 ## Contents
 
-- `paper/Goel_Busemann_3Area_Lp_v1.01.pdf` — Compiled preprint PDF (37 pages, 5 figures, 2 tables).
-- `tex/busemann_059A_v1.01.tex` — Complete standalone LaTeX source (`pdflatex`, two passes).
-- `arb_verifiers/` — 18-file 128-bit FLINT/Arb verification supplement (`lp51_sub2_arb.c`, `lp51_kappa_arb.c`, `lp48_kappa_arb.c`, 14 deterministic replay shell scripts, `README.md`, and `SHA256SUMS`).
-
-## How to verify
-
-From `arb_verifiers/`:
-
-```bash
-sha256sum -c SHA256SUMS
-```
-
-See `arb_verifiers/README.md` for compilation (`gcc -O3 ... -lflint -lm`, `libflint >= 3.0`) and full replay commands across all 14 band scripts.
+- `paper/Goel_Busemann_3Area_Lp_v2.pdf` — Version `v2` preprint PDF (38 pages, US Letter).
+- `paper/Goel_Busemann_3Area_Lp_v2.tex` — Complete standalone comment-free LaTeX source for version `v2`.
+- `arb_verifiers/` — 18-file 128-bit FLINT/Arb verification supplement (`SHA256SUMS` inside `arb_verifiers/`).
+- Lean 4 formalization preserved verbatim at tag [`v2.02`](https://github.com/david44hello/paper_busemann-3area-lp/tree/v2.02) (registered at [`PALOMAR-2026-12-14-000018`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000018&version=1)).
 
 ## Rights
 
-All rights reserved.
+All rights reserved for the preprint PDF and LaTeX source. The Lean 4 formalization at tag `v2.02` carries its own open-source license.
