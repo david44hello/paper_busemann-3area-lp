@@ -1,24 +1,29 @@
 # Busemann's (1949) Convex Extension Conjecture Holds for Three-Dimensional Area in Lp, 1.4275 ≤ p ≤ 3.6
 
 **Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v2` (December 20, 2026 UTC; mathematics unchanged, Palomar registry and Lean 4 formalization links added)  
-**Preprint (Hexagon Math):** [hexagonmath.org/2612.00934](https://hexagonmath.org/2612.00934)  
-**Preprint (Zenodo Concept DOI — latest version):** [10.5281/zenodo.25012861](https://doi.org/10.5281/zenodo.25012861) (v1: [10.5281/zenodo.25012862](https://doi.org/10.5281/zenodo.25012862))  
-**Palomar Registry:** [`PALOMAR-2026-12-14-000018`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000018&version=1)  
-**Lean 4 Formalization:** [`v2.02`](https://github.com/david44hello/paper_busemann-3area-lp/tree/v2.02)
+**Version:** v3  
+**Permanent record:** https://mathpreprints.org/JLVEL.OQGRZ  
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25551211  
+**Preprint (Zenodo, all versions):** https://doi.org/10.5281/zenodo.25012861  
+**Preprint (Hexagon):** https://hexagonmath.org/2612.00934
 
-[v2 Preprint PDF](paper/Goel_Busemann_3Area_Lp_v2.pdf) · [v2 LaTeX source](paper/Goel_Busemann_3Area_Lp_v2.tex)
+[Read the paper](paper/Goel_Busemann_3Area_Lp_v3.pdf) · [LaTeX source](paper/Goel_Busemann_3Area_Lp_v3.tex)
 
 ## Abstract
 
-Busemann's convex extension conjecture (1949; Busemann–Petty Problem 10, 1956) asks whether the k-dimensional Busemann–Hausdorff area density of every d-dimensional normed space extends from simple k-vectors to a norm on the k-th exterior power. Lines, two-planes, and hyperplanes are settled, whereas intermediate dimensions 3 ≤ k ≤ d−2 remain open in general. We prove global convex extension for three-dimensional area in every L_p space (d ≥ 4, including infinite-dimensional L_p) with 1.4275 ≤ p ≤ 3.6000, alongside large-tilt bounds on [1.25, 1.435] and [4, 6] and general Banach-space support theorems, second-variation polyconvexity upgrades, and constructive spectral floors separating positive semidefiniteness, polyconvexity, and rank-one convexity. Parts of the results are verified in Lean.
+Busemann's convex extension conjecture (1949; Busemann–Petty Problem 10, 1956) asks whether the k-dimensional Busemann–Hausdorff area density of every d-dimensional normed space extends from simple k-vectors to a norm on the k-th exterior power. Lines, two-planes, and hyperplanes are settled, whereas intermediate dimensions 3 ≤ k ≤ d−2 remain open in general. We prove global convex extension for three-dimensional area in every L_p space (d ≥ 4, including infinite-dimensional L_p) with 1.4275 ≤ p ≤ 3.6000, alongside large-tilt bounds on [1.25, 1.435] and [4, 6] and general Banach-space support theorems, second-variation polyconvexity upgrades, and constructive spectral floors separating positive semidefiniteness, polyconvexity, and rank-one convexity.
 
 ## Contents
 
-- `paper/Goel_Busemann_3Area_Lp_v2.pdf` — Version `v2` preprint PDF (38 pages, US Letter).
-- `paper/Goel_Busemann_3Area_Lp_v2.tex` — Complete standalone comment-free LaTeX source for version `v2`.
+- `paper/Goel_Busemann_3Area_Lp_v3.pdf` — preprint PDF (`v3`, 38 pages).
+- `paper/Goel_Busemann_3Area_Lp_v3.tex` — LaTeX source (`v3`).
 - `arb_verifiers/` — 18-file 128-bit FLINT/Arb verification supplement (`SHA256SUMS` inside `arb_verifiers/`).
-- Lean 4 formalization preserved verbatim at tag [`v2.02`](https://github.com/david44hello/paper_busemann-3area-lp/tree/v2.02) (registered at [`PALOMAR-2026-12-14-000018`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000018&version=1)).
+
+## Lean 4 Verification
+
+Lean 4 source: https://github.com/david44hello/paper_busemann-3area-lp/tree/v2.02/lean (checked with `lake comparator` using `nanoda` 0.4.32; registered on Palomar at https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000018&version=1 ). The one checked statement (for the one quadratic form with coefficients 20, −6, 16, and 37 in Part 3 of Theorem 5.6: the exact best lower bounds after correction by minors and on matrices of rank one, and that the second is larger) is proved unconditionally using only Lean's three standard axioms. The geometric origin of this form, the classification by symmetry, and the results on convex extension are not formalized as stated.
+
+The Lean folder also holds a library of supporting statements outside this check, listed in the files of the folder at tag `v2.02`.
 
 ## Rights
 

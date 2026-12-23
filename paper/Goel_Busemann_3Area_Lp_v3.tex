@@ -92,24 +92,25 @@
 
 \title[Busemann's Convex Extension Conjecture Holds for 3-Area in $L_p$, $1.4275 \le p \le 3.6$]{Busemann's (1949) Convex Extension Conjecture Holds for\\ Three-Dimensional Area in $L_p$, $1.4275 \le p \le 3.6$}
 \author{Dave Goel}
-\dedicatory{\upshape\footnotesize \href{https://doi.org/10.5281/zenodo.25012862}{First version: December 9, 2026.}\textsuperscript{1}\quad This version: December 20, 2026.}
+\dedicatory{\upshape\footnotesize \href{https://doi.org/10.5281/zenodo.25012862}{December 9, 2026}\textsuperscript{1} \textperiodcentered{} \href{https://mathpreprints.org/JLVEL.OQGRZ}{mathpreprints.org/JLVEL.OQGRZ}}
 \subjclass[2020]{Primary 52A21, 52A38, 49Q20; Secondary 46B20, 52A40, 53C60}
 \keywords{Busemann--Hausdorff area density, convex extension, polyconvexity, Busemann--Petty Problem 10, $L_p$ spaces, Terpstra--Choi gap, rank-one convexity}
 
+\usepackage{xurl}
 \begin{document}
 
 \begin{abstract}
-Busemann's convex extension conjecture (1949; Busemann--Petty Problem~10, 1956) asks whether the $k$-dimensional Busemann--Hausdorff area density of every $d$-dimensional normed space extends from simple $k$-vectors to a norm on the $k$-th exterior power. Lines, two-planes, and hyperplanes are settled, whereas intermediate dimensions $3 \le k \le d-2$ remain open in general. We prove global convex extension for three-dimensional area in every $L_p$ space ($d \ge 4$, including infinite-dimensional $L_p$) with $1.4275 \le p \le 3.6000$, alongside large-tilt bounds on $[1.25,1.435]$ and $[4,6]$ and general Banach-space support theorems. At second variation in every $(k,d)$, we prove polyconvexity on $C^2$ ellipsoid neighborhoods, two-sided $\ell_p^k$ intervals around $p=2$, and polar dual classes of inherited products, cross-polytopes, iterated bipyramids, and factor-additive $\ell_1$-joins, with global Grassmannian support upgrades at $E_0$ (and smooth collars) for coercive/gauge-fixed transversely stiffened norms. Finally, we prove constructive spectral floors against Choi's biquadratic witnesses and construct genuine Busemann Hessians separating positive semidefiniteness, polyconvexity, and rank-one convexity. Parts of the results are verified in Lean.\footnotemark[2]
+Busemann's convex extension conjecture (1949; Busemann--Petty Problem~10, 1956) asks whether the $k$-dimensional Busemann--Hausdorff area density of every $d$-dimensional normed space extends from simple $k$-vectors to a norm on the $k$-th exterior power. Lines, two-planes, and hyperplanes are settled, whereas intermediate dimensions $3 \le k \le d-2$ remain open in general. We prove global convex extension for three-dimensional area in every $L_p$ space ($d \ge 4$, including infinite-dimensional $L_p$) with $1.4275 \le p \le 3.6000$, alongside large-tilt bounds on $[1.25,1.435]$ and $[4,6]$ and general Banach-space support theorems. At second variation in every $(k,d)$, we prove polyconvexity on $C^2$ ellipsoid neighborhoods, two-sided $\ell_p^k$ intervals around $p=2$, and polar dual classes of inherited products, cross-polytopes, iterated bipyramids, and factor-additive $\ell_1$-joins, with global Grassmannian support upgrades at $E_0$ (and smooth collars) for coercive/gauge-fixed transversely stiffened norms. Finally, we prove constructive spectral floors against Choi's biquadratic witnesses and construct genuine Busemann Hessians separating positive semidefiniteness, polyconvexity, and rank-one convexity.\footnotemark[2]
 \end{abstract}
 
 \maketitle
-\footnotetext[1]{Public chronology (UTC):
-\begin{itemize}[leftmargin=1.0em,topsep=0pt,itemsep=0pt,parsep=0pt]
-\raggedright
-\item \textbf{2026-12-09, 13:25 UTC (\texttt{v1.01}, GitHub):} \url{https://github.com/david44hello/paper_busemann-3area-lp/tree/v1.01}
-\item \textbf{2026-12-09, 13:25 UTC (\texttt{v1.01}, Zenodo):} \href{https://doi.org/10.5281/zenodo.25012862}{doi:10.5281/zenodo.25012862} (latest at \href{https://doi.org/10.5281/zenodo.25012861}{doi:10.5281/zenodo.25012861} and Hexagon \url{https://hexagonmath.org/2612.00934} with \href{https://github.com/david44hello/paper_busemann-3area-lp/tree/main/timestamps}{timestamp proofs} on GitHub).
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_busemann-3area-lp/tree/main/timestamps}{timestamp proofs} on GitHub):
+\begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
+\item \textbf{2026-12-09, 13:25 UTC} --- v1.01: \href{https://doi.org/10.5281/zenodo.25012862}{doi:10.5281/zenodo.25012862} (latest \href{https://doi.org/10.5281/zenodo.25012861}{25012861}) $\cdot$ \href{https://github.com/david44hello/paper_busemann-3area-lp/tree/v1.01}{GitHub v1.01} $\cdot$ \href{https://hexagonmath.org/2612.00934}{Hexagon 2612.00934}
+\item \textbf{2026-12-20, 12:47 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25450939}{doi:10.5281/zenodo.25450939} $\cdot$ \href{https://github.com/david44hello/paper_busemann-3area-lp/tree/v2}{GitHub v2}
+\item \textbf{2026-12-23, 04:07 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25551211}{doi:10.5281/zenodo.25551211} $\cdot$ \href{https://github.com/david44hello/paper_busemann-3area-lp/tree/v3}{GitHub v3}
 \end{itemize}}
-\footnotetext[2]{We verify in Lean the exact gap between minor-correction and rank-one bounds for the fixed pyritohedron quadratic form. Verified in Lean~4 from Lean's three standard axioms alone, checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000018&version=1} with Lean source at \url{https://github.com/david44hello/paper_busemann-3area-lp/tree/v2.02/lean} --- Details: gives the sharp floors $(110 - 2\sqrt{1261})/3$ versus $528/37$ for the single form in Theorem~5.6(3); geometric realization, general symmetry classification, and global convex extension remain outside Lean.}
+\footnotetext[2]{Lean~4 source: \url{https://github.com/david44hello/paper_busemann-3area-lp/tree/v2.02/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000018&version=1} ). The one checked statement (for the one quadratic form with coefficients 20, $-6$, 16, and~37 in Part~3 of~Theorem~5.6: the exact best lower bounds after correction by minors and on matrices of rank one, and that the second is larger) is proved unconditionally using only Lean's three standard axioms. The geometric origin of this form, the classification by symmetry, and the results on convex extension are not formalized as stated.}
 \setcounter{footnote}{2}
 
 \section{Introduction, main results, and preliminaries}\label{sec:intro}
@@ -1690,7 +1691,7 @@ The optimal Euclidean Choi spectral floor satisfies $c_*(W_{\mathrm{Choi}}^{(k)}
 \end{conjecture}
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
 
 \appendix
 
